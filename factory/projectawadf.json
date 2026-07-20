@@ -1,0 +1,15 @@
+{
+	"name": "projectawadf",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true
+		}
+	},
+	"location": "eastus",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "ca5f6a42-e8be-419f-82d1-5a335123b46f",
+		"tenantId": "7d5df0c1-aaaf-4b11-8131-c265f60a2b62"
+	}
+}
