@@ -1,0 +1,17 @@
+{
+	"name": "Create Views Gold",
+	"properties": {
+		"content": {
+			"query": "--------------------------\n--- CREATE VIEW CALENDAR\n-------------------------\n\nCREATE VIEW gold.calendar\nAS\nSELECT\n  *\nFROM \n    OPENROWSET\n    (\n        BULK 'https://awprojectdl.blob.core.windows.net/silver/AdventureWorks_Calendar/',\n        FORMAT = 'PARQUET'\n    ) as QUERY1\n\n\n--------------------------\n--- CREATE VIEW Customers\n-------------------------\n\nCREATE VIEW gold.Customers\nAS\nSELECT\n  *\nFROM \n    OPENROWSET\n    (\n        BULK 'https://awprojectdl.blob.core.windows.net/silver/AdventureWorks_Customers/',\n        FORMAT = 'PARQUET'\n    ) as QUERY1\n\n\n    --------------------------\n--- CREATE VIEW Products\n-------------------------\n\nCREATE VIEW gold.Products\nAS\nSELECT\n  *\nFROM \n    OPENROWSET\n    (\n        BULK 'https://awprojectdl.blob.core.windows.net/silver/AdventureWorks_Products/',\n        FORMAT = 'PARQUET'\n    ) as QUERY1\n\n\n--------------------------\n--- CREATE VIEW Returns\n-------------------------\n\nCREATE VIEW gold.awReturns\nAS\nSELECT\n  *\nFROM \n    OPENROWSET\n    (\n        BULK 'https://awprojectdl.blob.core.windows.net/silver/AdventureWorks_returns/',\n        FORMAT = 'PARQUET'\n    ) as QUERY1\n\n\n--------------------------\n--- CREATE VIEW SALES\n-------------------------\n\nCREATE VIEW gold.sales\nAS\nSELECT\n  *\nFROM \n    OPENROWSET\n    (\n        BULK 'https://awprojectdl.blob.core.windows.net/silver/AdventureWorks_sales/',\n        FORMAT = 'PARQUET'\n    ) as QUERY1\n\n\n\n--------------------------\n--- CREATE VIEW subcatories\n-------------------------\n\nCREATE VIEW gold.subcatories\nAS\nSELECT\n  *\nFROM \n    OPENROWSET\n    (\n        BULK 'https://awprojectdl.blob.core.windows.net/silver/AdventureWorks_subcatories/',\n        FORMAT = 'PARQUET'\n    ) as QUERY1\n\n\n--------------------------\n--- CREATE VIEW territoris\n-------------------------\n\nCREATE VIEW gold.territoris\nAS\nSELECT\n  *\nFROM \n    OPENROWSET\n    (\n        BULK 'https://awprojectdl.blob.core.windows.net/silver/AdventureWorks_territoris/',\n        FORMAT = 'PARQUET'\n    ) as QUERY1\n\n",
+			"metadata": {
+				"language": "sql"
+			},
+			"currentConnection": {
+				"databaseName": "awdatabase",
+				"poolName": "Built-in"
+			},
+			"resultLimit": 5000
+		},
+		"type": "SqlQuery"
+	}
+}

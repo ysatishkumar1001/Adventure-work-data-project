@@ -1,0 +1,17 @@
+{
+	"name": "Create External Table",
+	"properties": {
+		"content": {
+			"query": "\n---------------------------------------\n------ CREATE EXTERNAL TABLE EXTSALES\n---------------------------------------\n\nCREATE EXTERNAL TABLE gold.extsales \nWITH \n(\n    LOCATION = 'extsales' ,\n    DATA_SOURCE = source_gold ,\n    FILE_FORMAT = format_parquet \n)\nAS\nSELECT * FROM gold.sales",
+			"metadata": {
+				"language": "sql"
+			},
+			"currentConnection": {
+				"databaseName": "awdatabase",
+				"poolName": "Built-in"
+			},
+			"resultLimit": 5000
+		},
+		"type": "SqlQuery"
+	}
+}
